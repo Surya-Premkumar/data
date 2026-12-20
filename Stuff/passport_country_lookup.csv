@@ -1,0 +1,53 @@
+ons_category_code,ons_category_label,iso3,world_map_name,mapping_status,notes
+-8,Does not apply,,,not_applicable,Not a geographical category
+1,Europe: United Kingdom,GBR,United Kingdom,mapped,Exact country-level match to supplied world110m.json properties.a3
+2,Europe: Ireland,IRL,Ireland,mapped,Exact country-level match to supplied world110m.json properties.a3
+3,Europe: Other Europe: EU Member countries: France,FRA,France,mapped,Exact country-level match to supplied world110m.json properties.a3
+4,Europe: Other Europe: EU Member countries: Germany,DEU,Germany,mapped,Exact country-level match to supplied world110m.json properties.a3
+5,Europe: Other Europe: EU Member countries: Italy,ITA,Italy,mapped,Exact country-level match to supplied world110m.json properties.a3
+6,Europe: Other Europe: EU Member countries: Portugal,PRT,Portugal,mapped,Exact country-level match to supplied world110m.json properties.a3
+7,Europe: Other Europe: EU Member countries: Spain,ESP,Spain,mapped,Exact country-level match to supplied world110m.json properties.a3
+8,Europe: Other Europe: EU Member countries: Lithuania,LTU,Lithuania,mapped,Exact country-level match to supplied world110m.json properties.a3
+9,Europe: Other Europe: EU Member countries: Poland,POL,Poland,mapped,Exact country-level match to supplied world110m.json properties.a3
+10,Europe: Other Europe: EU Member countries: Romania,ROU,Romania,mapped,Exact country-level match to supplied world110m.json properties.a3
+11,Europe: Other Europe: EU Member countries: Other EU countries,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+12,Europe: Other Europe: Rest of Europe: Turkey,TUR,Turkey,mapped,Exact country-level match to supplied world110m.json properties.a3
+13,Europe: Other Europe: Rest of Europe: Other Europe,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+14,Africa: North Africa,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+15,Africa: Central and Western Africa: Ghana,GHA,Ghana,mapped,Exact country-level match to supplied world110m.json properties.a3
+16,Africa: Central and Western Africa: Nigeria,NGA,Nigeria,mapped,Exact country-level match to supplied world110m.json properties.a3
+17,Africa: Central and Western Africa: Other Central and Western Africa,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+18,Africa: South and Eastern Africa: Kenya,KEN,Kenya,mapped,Exact country-level match to supplied world110m.json properties.a3
+19,Africa: South and Eastern Africa: Somalia,SOM,Somalia,mapped,Exact country-level match to supplied world110m.json properties.a3
+20,Africa: South and Eastern Africa: South Africa,ZAF,South Africa,mapped,Exact country-level match to supplied world110m.json properties.a3
+21,Africa: South and Eastern Africa: Zimbabwe,ZWE,Zimbabwe,mapped,Exact country-level match to supplied world110m.json properties.a3
+22,Africa: South and Eastern Africa: Other South and Eastern Africa,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+23,Middle East and Asia: Middle East: Iran,IRN,Iran,mapped,Exact country-level match to supplied world110m.json properties.a3
+24,Middle East and Asia: Middle East: Iraq,IRQ,Iraq,mapped,Exact country-level match to supplied world110m.json properties.a3
+25,Middle East and Asia: Middle East: Other Middle East,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+26,Middle East and Asia: Eastern Asia: China,CHN,China,mapped,Exact country-level match to supplied world110m.json properties.a3
+27,Middle East and Asia: Eastern Asia: Hong Kong (Special Administrative Region of China),HKG,,not_in_world110m,Valid ISO3 territory/country but no separate polygon in supplied world110m.json; do not place its count on another polygon
+28,Middle East and Asia: Eastern Asia: Japan,JPN,Japan,mapped,Exact country-level match to supplied world110m.json properties.a3
+29,Middle East and Asia: Eastern Asia: Other Eastern Asia,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+30,Middle East and Asia: Southern Asia: Afghanistan,AFG,Afghanistan,mapped,Exact country-level match to supplied world110m.json properties.a3
+31,Middle East and Asia: Southern Asia: Bangladesh,BGD,Bangladesh,mapped,Exact country-level match to supplied world110m.json properties.a3
+32,Middle East and Asia: Southern Asia: India,IND,India,mapped,Exact country-level match to supplied world110m.json properties.a3
+33,Middle East and Asia: Southern Asia: Pakistan,PAK,Pakistan,mapped,Exact country-level match to supplied world110m.json properties.a3
+34,Middle East and Asia: Southern Asia: Sri Lanka,LKA,Sri Lanka,mapped,Exact country-level match to supplied world110m.json properties.a3
+35,Middle East and Asia: Southern Asia: Other Southern Asia,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+36,Middle East and Asia: South-East Asia: Malaysia,MYS,Malaysia,mapped,Exact country-level match to supplied world110m.json properties.a3
+37,Middle East and Asia: South-East Asia: Philippines,PHL,Philippines,mapped,Exact country-level match to supplied world110m.json properties.a3
+38,Middle East and Asia: South-East Asia: Singapore,SGP,,not_in_world110m,Valid ISO3 territory/country but no separate polygon in supplied world110m.json; do not place its count on another polygon
+39,Middle East and Asia: South-East Asia: Other South-East Asia,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+40,Middle East and Asia: Central Asia,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+41,The Americas and the Caribbean: North America: Canada,CAN,Canada,mapped,Exact country-level match to supplied world110m.json properties.a3
+42,The Americas and the Caribbean: North America: United States,USA,United States of America,mapped,Exact country-level match to supplied world110m.json properties.a3
+43,The Americas and the Caribbean: Central America,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+44,The Americas and the Caribbean: South America,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+45,The Americas and the Caribbean: The Caribbean: Jamaica,JAM,Jamaica,mapped,Exact country-level match to supplied world110m.json properties.a3
+46,The Americas and the Caribbean: The Caribbean: Other Caribbean,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+47,Antarctica and Oceania: Australasia: Australia,AUS,Australia,mapped,Exact country-level match to supplied world110m.json properties.a3
+48,Antarctica and Oceania: Australasia: New Zealand,NZL,New Zealand,mapped,Exact country-level match to supplied world110m.json properties.a3
+49,Antarctica and Oceania: Other Antarctica and Oceania,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+50,British Overseas Territories,,,regional_or_other,ONS category combines countries/regions or other unspecified responses; cannot split into individual countries
+51,No passport held,,,no_passport,No passport held; not a country
